@@ -20,17 +20,17 @@ O projeto visa à **modelagem matemática e computacional** de diferentes opera�
 Cada pasta dentro de `Unit-Operations` corresponde a uma operação ou modelo desenvolvido, contendo:
 
 - 🧾 Notas teóricas sobre o desenvolvimento;  
-- 📂 Código-fonte do modelo;  
-- 📊 Exemplos de arquivos de simulação e dados de entrada;  
-- 📈 Exemplos de resultados e análises gráficas.
+- 💻 Código-fonte do modelo;  
+- 📈 Exemplos de inputs e resultados obtidos.
 
 Exemplos de operações unitárias incluídas ou em desenvolvimento:
 
-- Evaporador de simples efeitos - OK  
-- Evaporação de múltiplos efeitos - OK
-- Perda de carga em associação de escoamentos em série;
-- Perda de carga em associação de escoamentos em série e paralelo;
-- Dimensionamento de torre de Destilação Fracionada;
+- [X] Evaporador de simples efeitos
+- [ ] Evaporação de múltiplos efeitos
+- [X] Perda de carga em associação de tubulações em série;
+- [ ] Perda de carga em associação de tubulações em série e paralelo;
+- [ ] Dimensionamento de torre de Destilação Fracionada;
+
 ---
 
 ## ⚙️ Metodologia
